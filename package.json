@@ -1,0 +1,22 @@
+{
+  "name": "tg-wa-panel-bot",
+  "version": "1.0.0",
+  "description": "Professional Telegram Panel Bot for WhatsApp Appeal and Tools",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "baileys": "^6.7.9",
+    "fs-extra": "^11.2.0",
+    "mailparser": "^3.9.8",
+    "node-imap": "^0.9.6",
+    "node-telegram-bot-api": "^0.66.0",
+    "nodemailer": "^6.9.13",
+    "openai": "^6.39.0",
+    "pino": "^9.1.0"
+  },
+  "author": "Erlanggaa",
+  "license": "ISC"
+}
